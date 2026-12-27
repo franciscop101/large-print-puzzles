@@ -57,6 +57,11 @@ details img{max-width:420px;width:100%;height:auto;margin-top:.6rem;border:1px s
 .cards img{width:100%;height:auto;display:block;border-radius:6px}
 .card-title{display:block;font-weight:bold;margin-top:.5rem;color:var(--green);font-size:.95rem}
 .card-sub{display:block;font-size:.85rem;color:var(--muted)}
+.topic-group h3{font-size:1.2rem;margin:1.6rem 0 .5rem;padding-bottom:.25rem;border-bottom:3px solid var(--line);color:var(--green)}
+.popular{background:#fff6dc;border:2px solid #efd58a;border-radius:16px;padding:.4rem 1rem 1rem;margin:1.4rem 0}
+.popular h2{margin-top:.6rem}
+.cards-pop{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.related p{margin-top:1rem}
 .note{background:#fff;border:2px dashed var(--green);border-radius:12px;padding:.7rem 1rem;font-size:1rem;max-width:46rem}
 footer.site{border-top:2px solid var(--line);padding:1.2rem 0 2rem;font-size:.85rem;color:var(--muted)}
 .print-only{display:none}
